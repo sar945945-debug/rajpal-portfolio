@@ -3,927 +3,307 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
-
-<title>Rajpal Dukiya | Data Analyst & Developer</title>
-
+<meta name="theme-color" content="#fbf8f1">
+<meta name="description" content="Rajpal Dukiya — Data Analyst, Developer and Technology Enthusiast. Explore skills, projects, certificates and experience.">
+<title>Rajpal Dukiya | Personal Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root {
-    --bg: #f7f8fc;
-    --card: #ffffff;
-    --text: #172033;
-    --muted: #687386;
-    --accent: #3157d5;
-    --accent2: #13a89e;
-    --border: #e7eaf1;
-    --shadow: 0 12px 35px rgba(30,45,80,.07);
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.container {
-    width: min(1150px, 92%);
-    margin: auto;
-}
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(255,255,255,.93);
-    backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--border);
-}
-
-.navbar {
-    min-height: 75px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.logo {
-    font-size: 22px;
-    font-weight: 800;
-    color: var(--accent);
-}
-
-.logo span {
-    color: var(--text);
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    flex-wrap: wrap;
-}
-
-.nav-links a {
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--muted);
-    transition: .3s;
-}
-
-.nav-links a:hover {
-    color: var(--accent);
-}
-
-.nav-actions {
-    display: flex;
-    gap: 10px;
-}
-
-.small-btn {
-    border: 1px solid var(--border);
-    background: white;
-    padding: 9px 13px;
-    border-radius: 10px;
-    cursor: pointer;
-    font-weight: 700;
-}
-
-.hero {
-    padding: 90px 0 65px;
-    display: grid;
-    grid-template-columns: 1.3fr .7fr;
-    align-items: center;
-    gap: 50px;
-}
-
-.tag {
-    display: inline-block;
-    padding: 7px 14px;
-    border-radius: 30px;
-    background: #eaf0ff;
-    color: var(--accent);
-    font-size: 13px;
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-size: clamp(38px, 6vw, 66px);
-    line-height: 1.12;
-    margin-bottom: 15px;
-    letter-spacing: -2px;
-}
-
-.hero h1 span {
-    color: var(--accent);
-}
-
-.hero h2 {
-    color: var(--muted);
-    font-size: 21px;
-    margin-bottom: 18px;
-}
-
-.hero p {
-    color: var(--muted);
-    max-width: 650px;
-    font-size: 16px;
-}
-
-.buttons {
-    display: flex;
-    gap: 13px;
-    flex-wrap: wrap;
-    margin-top: 28px;
-}
-
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 20px;
-    border-radius: 11px;
-    font-weight: 800;
-    font-size: 14px;
-    transition: .3s;
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-}
-
-.primary {
-    background: var(--accent);
-    color: white;
-}
-
-.secondary {
-    background: white;
-    color: var(--text);
-    border: 1px solid var(--border);
-}
-
-.profile-area {
-    display: flex;
-    justify-content: center;
-    position: relative;
-}
-
-.profile-ring {
-    width: 285px;
-    height: 285px;
-    padding: 9px;
-    border-radius: 50%;
-    background: conic-gradient(
-        #3157d5,
-        #13a89e,
-        #8b6ce0,
-        #3157d5
-    );
-    animation: rotate 8s linear infinite;
-    box-shadow: 0 15px 45px rgba(49,87,213,.2);
-}
-
-.profile-ring img {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 6px solid white;
-    animation: counter 8s linear infinite;
-}
-
-@keyframes rotate {
-    to { transform: rotate(360deg); }
-}
-
-@keyframes counter {
-    to { transform: rotate(-360deg); }
-}
-
-.section {
-    padding: 75px 0;
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.section-heading span {
-    color: var(--accent);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.section-heading h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    margin-top: 8px;
-}
-
-.section-heading p {
-    color: var(--muted);
-    margin-top: 8px;
-}
-
-.card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 19px;
-    padding: 25px;
-    box-shadow: var(--shadow);
-    transition: .3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 18px 40px rgba(30,45,80,.11);
-}
-
-.about-grid {
-    display: grid;
-    grid-template-columns: 1.3fr .7fr;
-    gap: 22px;
-}
-
-.card h3 {
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: var(--muted);
-}
-
-.info-list {
-    list-style: none;
-}
-
-.info-list li {
-    padding: 9px 0;
-    border-bottom: 1px solid var(--border);
-    font-size: 14px;
-}
-
-.info-list li:last-child {
-    border: 0;
-}
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 17px;
-}
-
-.skill {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    padding: 23px 12px;
-    text-align: center;
-    font-weight: 800;
-    transition: .3s;
-}
-
-.skill:hover {
-    color: var(--accent);
-    transform: translateY(-5px);
-    border-color: var(--accent);
-}
-
-.skill .icon {
-    display: block;
-    font-size: 30px;
-    margin-bottom: 8px;
-}
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.project-card {
-    position: relative;
-    overflow: hidden;
-}
-
-.project-card .project-icon {
-    font-size: 32px;
-    margin-bottom: 13px;
-}
-
-.project-card h3 {
-    margin-bottom: 8px;
-}
-
-.project-card p {
-    margin-bottom: 14px;
-}
-
-.pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.pill {
-    background: #edf1ff;
-    color: var(--accent);
-    padding: 5px 10px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.timeline {
-    max-width: 800px;
-    margin: auto;
-}
-
-.timeline-item {
-    border-left: 3px solid var(--accent);
-    padding: 5px 0 25px 25px;
-    margin-left: 10px;
-    position: relative;
-}
-
-.timeline-item::before {
-    content: "";
-    position: absolute;
-    left: -9px;
-    top: 8px;
-    width: 15px;
-    height: 15px;
-    background: var(--accent);
-    border-radius: 50%;
-}
-
-.timeline-item p {
-    color: var(--muted);
-}
-
-.documents-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 17px;
-}
-
-.document-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-}
-
-.document-icon {
-    min-width: 50px;
-    height: 50px;
-    display: grid;
-    place-items: center;
-    border-radius: 13px;
-    background: #edf1ff;
-    font-size: 25px;
-}
-
-.document-card h3 {
-    font-size: 17px;
-    margin-bottom: 5px;
-}
-
-.document-card p {
-    font-size: 13px;
-    margin-bottom: 13px;
-}
-
-.document-actions {
-    display: flex;
-    gap: 9px;
-    flex-wrap: wrap;
-}
-
-.doc-btn {
-    display: inline-block;
-    padding: 8px 12px;
-    border-radius: 8px;
-    background: var(--accent);
-    color: white;
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.doc-btn.download {
-    background: #eaf8f5;
-    color: #087f70;
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-}
-
-.contact-item {
-    padding: 20px;
-    border-radius: 14px;
-    background: white;
-    border: 1px solid var(--border);
-}
-
-.contact-item strong {
-    display: block;
-    margin-bottom: 5px;
-}
-
-.contact-item p,
-.contact-item a {
-    color: var(--muted);
-    overflow-wrap: anywhere;
-}
-
-footer {
-    padding: 30px 0;
-    text-align: center;
-    background: #172033;
-    color: white;
-}
-
-footer p {
-    font-size: 13px;
-    color: #c6cede;
-}
-
-.reveal {
-    opacity: 0;
-    transform: translateY(25px);
-    transition: .7s ease;
-}
-
-.reveal.show {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-@media(max-width:850px) {
-    .hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-        padding-top: 55px;
-    }
-
-    .hero p {
-        margin: auto;
-    }
-
-    .buttons {
-        justify-content: center;
-    }
-
-    .profile-area {
-        grid-row: 1;
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .skills-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .nav-links {
-        gap: 12px;
-        justify-content: center;
-    }
-
-    .navbar {
-        padding: 14px 0;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-}
-
-@media(max-width:600px) {
-    .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .project-grid,
-    .documents-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .profile-ring {
-        width: 220px;
-        height: 220px;
-    }
-
-    .section {
-        padding: 55px 0;
-    }
-
-    .section-heading h2 {
-        font-size: 29px;
-    }
-
-    .nav-links {
-        font-size: 12px;
-    }
-}
+:root{
+ --gold:#b88735;--gold-light:#e8c982;--gold-pale:#f7edda;
+ --ink:#24231f;--muted:#77746d;--paper:#fbf8f1;--white:#fff;
+ --line:#e9e0d1;--dark:#24231f;--shadow:0 18px 55px rgba(55,43,23,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
+.container{width:min(1160px,90%);margin:auto}
+#progress{position:fixed;z-index:2000;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+header{position:sticky;top:0;z-index:1000;background:rgba(251,248,241,.93);backdrop-filter:blur(16px);border-bottom:1px solid rgba(190,165,120,.25)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:800 27px "Playfair Display",serif;letter-spacing:.5px}.logo span,.gold{color:var(--gold)}
+.nav-links{display:flex;gap:21px;align-items:center}.nav-links a{font-size:12px;font-weight:800;color:#666158;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.lang,.menu{border:1px solid var(--gold);background:transparent;color:var(--gold);border-radius:30px;padding:8px 14px;font-weight:800;font-size:12px}
+.menu{display:none;border:0;font-size:25px;padding:3px}
+section{padding:92px 0;position:relative}
+.section-head{text-align:center;margin:0 auto 44px;max-width:700px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:800;text-transform:uppercase}
+.section-head h2{font:700 clamp(31px,4vw,46px) "Playfair Display",serif;margin:8px 0 10px}
+.section-head p{color:var(--muted);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:30px;background:var(--gold);color:white;border:1px solid var(--gold);font-size:13px;font-weight:800;transition:.25s}
+.btn:hover{transform:translateY(-3px);background:#9d7027;box-shadow:var(--shadow)}
+.btn.outline{background:transparent;color:var(--gold)}.btn.outline:hover{background:var(--gold);color:#fff}
+.hero{min-height:660px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(circle at 82% 20%,#f2e5cb 0,transparent 29%),linear-gradient(115deg,#fff 0%,#fbf8f1 68%,#f7efdf 100%)}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(184,135,53,.14);border-radius:50%;right:-180px;bottom:-250px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;position:relative;z-index:1}
+.hero-label{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:800;margin-bottom:18px}
+h1{font:800 clamp(43px,6vw,72px)/1.08 "Playfair Display",serif;margin-bottom:16px;letter-spacing:-1px}
+.hero h1 span{color:var(--gold)}
+.role{font-size:17px;font-weight:800;margin-bottom:15px}
+.hero-copy{max-width:570px;color:var(--muted);font-size:15px;line-height:1.95;margin-bottom:26px}
+.actions,.socials{display:flex;gap:12px;flex-wrap:wrap}.socials{margin-top:25px;gap:22px}
+.socials a{font-size:13px;font-weight:800;color:#6d685e}.socials a:hover{color:var(--gold)}
+.photo-area{min-height:420px;display:grid;place-items:center;position:relative}
+.photo-backdrop{position:absolute;width:340px;height:390px;border-radius:48% 48% 24px 24px;background:linear-gradient(145deg,#f2e2c3,#fffaf0);transform:rotate(5deg)}
+.photo-ring{position:absolute;width:345px;height:345px;border:1px solid rgba(184,135,53,.55);border-radius:50%;animation:spin 35s linear infinite}
+.photo-ring:before,.photo-ring:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.photo-ring:before{top:35px;left:48px}.photo-ring:after{bottom:35px;right:48px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.profile-photo{width:285px;height:285px;object-fit:cover;object-position:center 18%;border:9px solid white;border-radius:50%;box-shadow:0 22px 60px rgba(40,30,15,.18);z-index:1}
+.float-card{position:absolute;background:#fff;padding:12px 17px;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);font-size:12px;font-weight:800;z-index:2;animation:float 4s ease-in-out infinite}
+.float-one{top:55px;right:-5px}.float-two{bottom:52px;left:-5px;animation-delay:1s}
+@keyframes float{50%{transform:translateY(-8px)}}
+.quick-strip{background:#fff;border-block:1px solid var(--line);padding:26px 0}
+.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center}
+.quick-grid>div+div{border-left:1px solid var(--line)}
+.quick-grid strong{display:block;color:var(--gold);font-size:17px}.quick-grid span{font-size:12px;color:var(--muted)}
+.education{background:#f5f0e6}
+.timeline{max-width:850px;margin:auto;position:relative}
+.timeline:before{content:"";position:absolute;left:16px;top:5px;bottom:8px;width:2px;background:#dfc99f}
+.timeline-item{position:relative;padding:0 0 20px 52px}
+.dot{position:absolute;left:7px;top:17px;width:20px;height:20px;border-radius:50%;background:var(--gold);border:5px solid #f0dfbf}
+.timeline-card,.skill-card,.certificate-card,.project-card,.contact-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 25px rgba(55,43,23,.035);transition:.25s}
+.timeline-card:hover,.skill-card:hover,.certificate-card:hover,.project-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.timeline-card h3{font-size:17px;margin-bottom:5px}.timeline-card p{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;margin-top:9px;background:var(--gold-pale);color:#936820;padding:5px 12px;border-radius:20px;font-size:11px;font-weight:800}
+.skills-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:45px;align-items:center}
+.skill-orbit{width:280px;height:280px;border:1px dashed var(--gold);border-radius:50%;margin:auto;display:grid;place-items:center;position:relative}
+.orbit-center{width:190px;height:190px;border-radius:50%;background:var(--gold-pale);display:grid;place-content:center;text-align:center}
+.orbit-center strong{font:800 30px "Playfair Display",serif;color:var(--gold)}.orbit-center span{font-size:11px;color:var(--muted);letter-spacing:2px}
+.orbit-dot{position:absolute;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:white;font-size:10px;font-weight:800;box-shadow:0 5px 15px #b8873540}
+.orbit-dot:nth-child(2){top:-14px;left:116px}.orbit-dot:nth-child(3){right:-14px;top:116px}.orbit-dot:nth-child(4){bottom:-14px;left:116px}.orbit-dot:nth-child(5){left:-14px;top:116px}
+.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.skill-card{padding:18px}.skill-card h3{font-size:14px;margin-bottom:5px}.skill-card p{font-size:12px;color:var(--muted)}
+.skill-card:before{content:"✦";color:var(--gold);font-size:13px;margin-right:7px}
+.certificates{background:#f5f0e6}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.certificate-card{display:flex;gap:15px;align-items:flex-start}
+.cert-icon{width:49px;height:49px;flex:0 0 49px;border-radius:14px;background:var(--gold-pale);display:grid;place-items:center;font-size:22px}
+.certificate-card h3{font-size:15px;margin:2px 0 4px}.certificate-card p{font-size:12px;color:var(--muted)}
+.doc-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.doc-actions a{background:#fbf5e9;border:1px solid #ead9b8;color:#90651f;border-radius:22px;padding:8px 12px;font-size:11px;font-weight:800;transition:.2s}
+.doc-actions a:hover{background:var(--gold);color:white}
+.projects{background:#fff}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.project-card{position:relative;overflow:hidden}
+.project-icon{width:48px;height:48px;background:var(--gold-pale);border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:15px}
+.project-card h3{font-size:17px;margin-bottom:8px}.project-card p{font-size:13px;color:var(--muted);min-height:78px}
+.project-links{display:flex;flex-wrap:wrap;gap:13px;margin-top:15px}
+.project-links a{font-size:12px;color:#95691f;font-weight:800}.project-links a:hover{text-decoration:underline}
+.experience{background:var(--dark);color:white}.experience .section-head p{color:#c4c0b7}
+.experience-card{max-width:850px;margin:auto;background:#302e29;border:1px solid #5a4b30;border-radius:19px;padding:30px;position:relative}
+.experience-card:before{content:"";position:absolute;left:0;top:20px;bottom:20px;width:4px;background:var(--gold-light);border-radius:4px}
+.experience-top{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.experience-card h3{color:var(--gold-light);font-size:21px}.company{font-size:13px;color:#e2ded5}
+.date{font-size:11px;color:var(--gold-light);background:#454035;padding:7px 12px;border-radius:20px}
+.experience-card p{font-size:13px;color:#d0ccc3;margin-top:16px;line-height:1.9}
+.resume{background:#f5ead5}
+.resume-box{max-width:900px;margin:auto;background:white;border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:var(--shadow)}
+.resume-box h3{font:700 25px "Playfair Display",serif;margin-bottom:7px}.resume-box p{font-size:13px;color:var(--muted);max-width:530px}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px}
+.contact-card h3{font:700 23px "Playfair Display",serif;margin-bottom:17px}
+.contact-item{display:flex;gap:12px;align-items:center;margin:18px 0}
+.contact-icon{width:41px;height:41px;flex:0 0 41px;border-radius:12px;background:var(--gold-pale);color:var(--gold);display:grid;place-items:center;font-weight:800}
+.contact-item small{display:block;font-size:10px;color:#999184;letter-spacing:1px}.contact-item a,.contact-item strong{font-size:13px;overflow-wrap:anywhere}
+.form-group{margin-bottom:14px}.form-group label{display:block;font-size:12px;font-weight:800;margin-bottom:6px}
+.form-group input,.form-group textarea{width:100%;padding:13px;border:1px solid var(--line);border-radius:10px;font:13px "DM Sans",sans-serif;outline:none;background:#fffdfa}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #b887351a}
+.form-group textarea{min-height:115px;resize:vertical}
+footer{background:var(--dark);color:white;text-align:center;padding:34px 0}
+.footer-logo{font:800 27px "Playfair Display",serif}.footer-logo span{color:var(--gold-light)}
+footer p{font-size:12px;color:#bdb8ae;margin-top:8px}.footer-links{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:15px 0}
+.footer-links a{font-size:12px;color:#e1dcd2}.footer-links a:hover{color:var(--gold-light)}
+#topBtn{position:fixed;right:20px;bottom:20px;width:45px;height:45px;border:0;border-radius:50%;background:var(--gold);color:#fff;font-size:20px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:900}
+#topBtn.show{opacity:1;visibility:visible}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.nav-links{gap:12px}.nav-links a{font-size:11px}.hero-grid{gap:25px}.project-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+ section{padding:68px 0}.nav{height:67px}.menu{display:block}
+ .nav-links{display:none;position:absolute;top:67px;left:0;right:0;background:#fff;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+ .nav-links.open{display:flex}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;text-align:center}
+ .hero-copy{margin-inline:auto}.actions,.socials{justify-content:center}.photo-area{grid-row:1;min-height:330px}
+ .photo-ring{width:285px;height:285px}.photo-backdrop{width:285px;height:315px}.profile-photo{width:245px;height:245px}
+ .float-one{right:0}.float-two{left:0}.quick-grid{grid-template-columns:1fr;gap:13px}
+ .quick-grid>div+div{border:0;border-top:1px solid var(--line);padding-top:13px}
+ .skills-layout{grid-template-columns:1fr;gap:38px}.certificate-grid,.contact-grid{grid-template-columns:1fr}
+ .resume-box{display:block;text-align:center}.resume-box .actions{margin-top:20px;justify-content:center}
+}
+@media(max-width:480px){.skill-grid,.project-grid{grid-template-columns:1fr}.skill-orbit{width:245px;height:245px}.orbit-center{width:170px;height:170px}.orbit-dot:nth-child(2),.orbit-dot:nth-child(4){left:100px}.experience-card{padding:24px 19px}.certificate-card{padding:18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
-
 <body>
-
+<div id="progress"></div>
 <header>
-    <div class="container navbar">
-        <a href="#home" class="logo">RD<span>.</span></a>
-
-        <nav class="nav-links">
-            <a href="#home" data-en="Home" data-hi="होम">Home</a>
-            <a href="#about" data-en="About" data-hi="परिचय">About</a>
-            <a href="#skills" data-en="Skills" data-hi="स्किल्स">Skills</a>
-            <a href="#projects" data-en="Projects" data-hi="प्रोजेक्ट्स">Projects</a>
-            <a href="#documents" data-en="Documents" data-hi="दस्तावेज़">Documents</a>
-            <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
-        </nav>
-
-        <div class="nav-actions">
-            <button class="small-btn" onclick="toggleLanguage()" id="langBtn">हिंदी</button>
-        </div>
-    </div>
+ <div class="container nav">
+  <a class="logo" href="#home">RAJ<span>PAL.</span></a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home" data-en="Home" data-hi="होम">Home</a>
+   <a href="#education" data-en="Education" data-hi="शिक्षा">Education</a>
+   <a href="#skills" data-en="Skills" data-hi="स्किल्स">Skills</a>
+   <a href="#certificates" data-en="Certificates" data-hi="सर्टिफिकेट">Certificates</a>
+   <a href="#projects" data-en="Projects" data-hi="प्रोजेक्ट्स">Projects</a>
+   <a href="#experience" data-en="Experience" data-hi="अनुभव">Experience</a>
+   <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+  </nav>
+  <div class="nav-right">
+   <button class="lang" id="langBtn" type="button">हिंदी</button>
+   <button class="menu" id="menuBtn" type="button" aria-label="Open navigation">☰</button>
+  </div>
+ </div>
 </header>
-
 <main>
-
-<section class="container hero" id="home">
-    <div>
-        <span class="tag" data-en="WELCOME TO MY PORTFOLIO" data-hi="मेरे पोर्टफोलियो में आपका स्वागत है">WELCOME TO MY PORTFOLIO</span>
-
-        <h1>Hi, I'm <span>Rajpal Dukiya</span></h1>
-
-        <h2 data-en="Data Analyst | Developer | Programmer" data-hi="डेटा एनालिस्ट | डेवलपर | प्रोग्रामर">
-            Data Analyst | Developer | Programmer
-        </h2>
-
-        <p data-en="I am passionate about Data Analysis, Python programming, dashboard development and building useful applications. I enjoy learning technologies and solving practical problems through data and code."
-           data-hi="मुझे डेटा एनालिसिस, Python प्रोग्रामिंग, डैशबोर्ड डेवलपमेंट और उपयोगी एप्लिकेशन बनाने में रुचि है। मुझे नई टेक्नोलॉजी सीखना और डेटा व कोड के माध्यम से समस्याओं का समाधान करना पसंद है।">
-           I am passionate about Data Analysis, Python programming, dashboard development and building useful applications. I enjoy learning technologies and solving practical problems through data and code.
-        </p>
-
-        <div class="buttons">
-            <a href="#projects" class="btn primary" data-en="Explore Projects ↗" data-hi="प्रोजेक्ट देखें ↗">Explore Projects ↗</a>
-
-            <a href="rajpal%20resume%20profactional(1).pdf" target="_blank" rel="noopener" class="btn secondary">
-                View Resume ↗
-            </a>
-
-            <a href="rajpal%20resume%20profactional(1).pdf" download class="btn secondary">
-                Download Resume ↓
-            </a>
-        </div>
-    </div>
-
-    <div class="profile-area">
-        <div class="profile-ring">
-            <img src="profile.jpg" alt="Rajpal Dukiya Profile Photo">
-        </div>
-    </div>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div class="hero-content reveal">
+   <div class="hero-label" data-en="WELCOME TO MY PORTFOLIO" data-hi="मेरे पोर्टफोलियो में आपका स्वागत है">WELCOME TO MY PORTFOLIO</div>
+   <h1>Hi, I'm<br><span>Rajpal Dukiya</span></h1>
+   <div class="role gold" data-en="Data Analyst | Developer | Programmer" data-hi="डेटा एनालिस्ट | डेवलपर | प्रोग्रामर">Data Analyst | Developer | Programmer</div>
+   <p class="hero-copy" data-en="I work with data, build practical digital projects and explore technology. My interests include Python, SQL, Power BI, data visualization and application development. I enjoy learning by building and turning ideas into useful solutions." data-hi="मैं डेटा के साथ काम करता हूं, प्रैक्टिकल डिजिटल प्रोजेक्ट बनाता हूं और टेक्नोलॉजी सीखता हूं। मेरी रुचियों में Python, SQL, Power BI, डेटा विज़ुअलाइजेशन और एप्लिकेशन डेवलपमेंट शामिल हैं। मुझे प्रोजेक्ट बनाकर सीखना और आइडिया को उपयोगी समाधान में बदलना पसंद है।">I work with data, build practical digital projects and explore technology. My interests include Python, SQL, Power BI, data visualization and application development. I enjoy learning by building and turning ideas into useful solutions.</p>
+   <div class="actions">
+    <a class="btn" href="#projects" data-en="Explore My Work →" data-hi="मेरे प्रोजेक्ट देखें →">Explore My Work →</a>
+    <a class="btn outline" href="RAJPAL%20RESUME%20PRIMUME.pdf" target="_blank" rel="noopener" data-en="View Resume ↗" data-hi="रिज्यूमे देखें ↗">View Resume ↗</a>
+   </div>
+   <div class="socials">
+    <a href="https://github.com/sar945945-debug" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/rajpal-dukiya-8a545a323" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://www.instagram.com/rajpal_dukiya" target="_blank" rel="noopener">Instagram ↗</a>
+   </div>
+  </div>
+  <div class="photo-area reveal">
+   <div class="photo-backdrop"></div><div class="photo-ring"></div>
+   <img class="profile-photo" src="profile.jpg" alt="Rajpal Dukiya profile photo">
+   <div class="float-card float-one">✦ Data Analysis</div>
+   <div class="float-card float-two">✧ Continuous Learning</div>
+  </div>
+ </div>
 </section>
-
-<section class="section" id="about">
-    <div class="container">
-        <div class="section-heading reveal">
-            <span>ABOUT ME</span>
-            <h2 data-en="Who I Am" data-hi="मेरे बारे में">Who I Am</h2>
-            <p data-en="A little introduction about my journey and interests."
-               data-hi="मेरी शिक्षा, यात्रा और रुचियों का संक्षिप्त परिचय।">
-               A little introduction about my journey and interests.
-            </p>
-        </div>
-
-        <div class="about-grid">
-            <div class="card reveal">
-                <h3 data-en="My Introduction" data-hi="मेरा परिचय">My Introduction</h3>
-                <p data-en="I am Rajpal Dukiya, pursuing Bachelor of Arts at MDSU, Ajmer. I have completed training in Data Analytics from Mastercode Infotech, Hadapsar, Pune. My interests include Python, SQL, Power BI, Excel, data visualization and application development. I am continuously improving my technical and practical skills."
-                   data-hi="मैं राजपाल दुकिया हूँ और MDSU, अजमेर से Bachelor of Arts कर रहा हूँ। मैंने Mastercode Infotech, Hadapsar, Pune से Data Analytics की ट्रेनिंग पूरी की है। मेरी रुचियों में Python, SQL, Power BI, Excel, Data Visualization और Application Development शामिल हैं।">
-                   I am Rajpal Dukiya, pursuing Bachelor of Arts at MDSU, Ajmer. I have completed training in Data Analytics from Mastercode Infotech, Hadapsar, Pune. My interests include Python, SQL, Power BI, Excel, data visualization and application development. I am continuously improving my technical and practical skills.
-                </p>
-            </div>
-
-            <div class="card reveal">
-                <h3 data-en="Personal Details" data-hi="व्यक्तिगत जानकारी">Personal Details</h3>
-                <ul class="info-list">
-                    <li>📍 Nagaur, Rajasthan, India</li>
-                    <li>🎓 BA – Pursuing</li>
-                    <li>💻 Data Analysis & Development</li>
-                    <li>🌐 Hindi, English, Marathi, Rajasthani</li>
-                    <li>💼 Open to Learning & Opportunities</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="section" id="skills">
-    <div class="container">
-        <div class="section-heading reveal">
-            <span>MY TECHNOLOGIES</span>
-            <h2 data-en="Technical Skills" data-hi="तकनीकी कौशल">Technical Skills</h2>
-            <p data-en="Tools and technologies I have studied and practiced."
-               data-hi="वे टूल्स और टेक्नोलॉजी जिनका मैंने अध्ययन और अभ्यास किया है।">
-               Tools and technologies I have studied and practiced.
-            </p>
-        </div>
-
-        <div class="skills-grid">
-            <div class="skill reveal"><span class="icon">🐍</span>Python</div>
-            <div class="skill reveal"><span class="icon">🔢</span>NumPy</div>
-            <div class="skill reveal"><span class="icon">🐼</span>Pandas</div>
-            <div class="skill reveal"><span class="icon">📊</span>Matplotlib</div>
-            <div class="skill reveal"><span class="icon">📈</span>Seaborn</div>
-            <div class="skill reveal"><span class="icon">🗄️</span>SQL</div>
-            <div class="skill reveal"><span class="icon">📉</span>Power BI</div>
-            <div class="skill reveal"><span class="icon">📗</span>Advanced Excel</div>
-            <div class="skill reveal"><span class="icon">🌐</span>HTML</div>
-            <div class="skill reveal"><span class="icon">🎨</span>CSS</div>
-            <div class="skill reveal"><span class="icon">⚙️</span>JavaScript</div>
-            <div class="skill reveal"><span class="icon">🔗</span>Git & GitHub</div>
-        </div>
-    </div>
-</section>
-
-<section class="section" id="projects">
-    <div class="container">
-        <div class="section-heading reveal">
-            <span>MY WORK</span>
-            <h2 data-en="Projects & Practice" data-hi="प्रोजेक्ट्स और प्रैक्टिस">Projects & Practice</h2>
-            <p data-en="Some areas of my practical learning and development."
-               data-hi="मेरे व्यावहारिक सीखने और डेवलपमेंट के कुछ क्षेत्र।">
-               Some areas of my practical learning and development.
-            </p>
-        </div>
-
-        <div class="project-grid">
-            <div class="card project-card reveal">
-                <div class="project-icon">📊</div>
-                <h3>Power BI Dashboards</h3>
-                <p>Interactive dashboards, KPIs, charts, filters and data insights using Power BI, Excel and SQL.</p>
-                <div class="pills">
-                    <span class="pill">Power BI</span>
-                    <span class="pill">Excel</span>
-                    <span class="pill">SQL</span>
-                </div>
-            </div>
-
-            <div class="card project-card reveal">
-                <div class="project-icon">🐍</div>
-                <h3>Raj Data Analyzer</h3>
-                <p>A data analysis application concept focused on data cleaning, analysis and visualization.</p>
-                <div class="pills">
-                    <span class="pill">Python</span>
-                    <span class="pill">Streamlit</span>
-                    <span class="pill">Pandas</span>
-                </div>
-            </div>
-
-            <div class="card project-card reveal">
-                <div class="project-icon">🌐</div>
-                <h3>Personal Portfolio Website</h3>
-                <p>A responsive personal portfolio website to present my profile, skills, projects and documents.</p>
-                <div class="pills">
-                    <span class="pill">HTML</span>
-                    <span class="pill">CSS</span>
-                    <span class="pill">JavaScript</span>
-                </div>
-            </div>
-
-            <div class="card project-card reveal">
-                <div class="project-icon">🌾</div>
-                <h3>Rajasthan Kisan Sevaye</h3>
-                <p>A farmer-focused web project concept.</p>
-                <div class="pills">
-                    <span class="pill">Web Development</span>
-                    <span class="pill">HTML</span>
-                    <span class="pill">CSS</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="section" id="education">
-    <div class="container">
-        <div class="section-heading reveal">
-            <span>MY JOURNEY</span>
-            <h2 data-en="Education & Experience" data-hi="शिक्षा और अनुभव">Education & Experience</h2>
-        </div>
-
-        <div class="timeline">
-            <div class="timeline-item reveal">
-                <h3>Bachelor of Arts – Pursuing</h3>
-                <p>MDSU, Ajmer | 2024 – Present</p>
-            </div>
-
-            <div class="timeline-item reveal">
-                <h3>Senior Secondary – 12th Agriculture</h3>
-                <p>RBSE | 2023</p>
-            </div>
-
-            <div class="timeline-item reveal">
-                <h3>Secondary – 10th</h3>
-                <p>RBSE | 2021</p>
-            </div>
-
-            <div class="timeline-item reveal">
-                <h3>Data Analytics Training</h3>
-                <p>Mastercode Infotech, Hadapsar, Pune | Grade A</p>
-            </div>
-
-            <div class="timeline-item reveal">
-                <h3>Internship Experience</h3>
-                <p>AvaniR Technologies Pvt. Ltd.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="section" id="documents">
-    <div class="container">
-        <div class="section-heading reveal">
-            <span>MY DOCUMENTS</span>
-            <h2 data-en="Certificates & Documents" data-hi="सर्टिफिकेट और दस्तावेज़">Certificates & Documents</h2>
-            <p data-en="View or download my professional documents."
-               data-hi="मेरे प्रोफेशनल दस्तावेज़ देखें या डाउनलोड करें।">
-               View or download my professional documents.
-            </p>
-        </div>
-
-        <div class="documents-grid">
-
-            <!-- RESUME -->
-            <div class="card document-card reveal">
-                <div class="document-icon">📄</div>
-                <div>
-                    <h3>Professional Resume</h3>
-                    <p>Rajpal Dukiya – Resume</p>
-                    <div class="document-actions">
-                        <a class="doc-btn" href="rajpal%20resume%20profactional(1).pdf" target="_blank" rel="noopener">View ↗</a>
-                        <a class="doc-btn download" href="rajpal%20resume%20profactional(1).pdf" download>Download ↓</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- OFFER LETTER -->
-            <div class="card document-card reveal">
-                <div class="document-icon">💼</div>
-                <div>
-                    <h3>Internship Offer Letter</h3>
-                    <p>AvaniR Technologies Pvt. Ltd.</p>
-                    <div class="document-actions">
-                        <a class="doc-btn" href="Job_Offer_Letter(1).pdf" target="_blank" rel="noopener">View ↗</a>
-                        <a class="doc-btn download" href="Job_Offer_Letter(1).pdf" download>Download ↓</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- DATA ANALYTICS -->
-            <div class="card document-card reveal">
-                <div class="document-icon">🏅</div>
-                <div>
-                    <h3>Data Analytics Certificate</h3>
-                    <p>Mastercode Infotech, Hadapsar, Pune – Grade A</p>
-                    <div class="document-actions">
-                        <a class="doc-btn" href="Certificate%20Format.pdf" target="_blank" rel="noopener">View ↗</a>
-                        <a class="doc-btn download" href="Certificate%20Format.pdf" download>Download ↓</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- PYTHON CERTIFICATE -->
-            <div class="card document-card reveal">
-                <div class="document-icon">🐍</div>
-                <div>
-                    <h3>Python for Data Analysis</h3>
-                    <p>Google Cloud Certificate</p>
-                    <div class="document-actions">
-                        <a class="doc-btn" href="rajpal%20certificate.pdf" target="_blank" rel="noopener">View ↗</a>
-                        <a class="doc-btn download" href="rajpal%20certificate.pdf" download>Download ↓</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- GOOGLE CLOUD AI -->
-            <div class="card document-card reveal">
-                <div class="document-icon">☁️</div>
-                <div>
-                    <h3>Introduction to Generative AI Studio</h3>
-                    <p>Google Cloud Certificate</p>
-                    <div class="document-actions">
-                        <a class="doc-btn" href="rajpal%20google%20cloud%20certifacte(3).pdf" target="_blank" rel="noopener">View ↗</a>
-                        <a class="doc-btn download" href="rajpal%20google%20cloud%20certifacte(3).pdf" download>Download ↓</a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<section class="section" id="contact">
-    <div class="container">
-        <div class="section-heading reveal">
-            <span>GET IN TOUCH</span>
-            <h2 data-en="Contact Me" data-hi="मुझसे संपर्क करें">Contact Me</h2>
-            <p data-en="Feel free to connect for professional opportunities and collaboration."
-               data-hi="प्रोफेशनल अवसरों और सहयोग के लिए संपर्क करें।">
-               Feel free to connect for professional opportunities and collaboration.
-            </p>
-        </div>
-
-        <div class="contact-grid">
-            <div class="contact-item reveal">
-                <strong>📧 Email</strong>
-                <a href="mailto:rajpal492518@gmail.com">rajpal492518@gmail.com</a>
-            </div>
-
-            <div class="contact-item reveal">
-                <strong>🔗 LinkedIn</strong>
-                <a href="https://www.linkedin.com/in/rajpal-dukiya-8a545a323/" target="_blank" rel="noopener">Visit LinkedIn Profile ↗</a>
-            </div>
-
-            <div class="contact-item reveal">
-                <strong>💻 GitHub</strong>
-                <a href="https://github.com/sar945945-debug" target="_blank" rel="noopener">Visit GitHub Profile ↗</a>
-            </div>
-
-            <div class="contact-item reveal">
-                <strong>📍 Location</strong>
-                <p>Nagaur, Rajasthan, India</p>
-            </div>
-        </div>
-    </div>
-</section>
-
+<div class="quick-strip"><div class="container quick-grid">
+ <div><strong data-en="B.A. Pursuing" data-hi="बी.ए. जारी">B.A. Pursuing</strong><span data-en="MDSU, Ajmer" data-hi="एमडीएसयू, अजमेर">MDSU, Ajmer</span></div>
+ <div><strong>Data Analysis</strong><span data-en="Technical Focus" data-hi="तकनीकी क्षेत्र">Technical Focus</span></div>
+ <div><strong data-en="Data Analyst Intern" data-hi="डेटा एनालिस्ट इंटर्न">Data Analyst Intern</strong><span>AvaniR Technologies Pvt. Ltd.</span></div>
+</div></div>
+<section class="education" id="education"><div class="container">
+ <div class="section-head reveal"><span class="eyebrow" data-en="MY BACKGROUND" data-hi="मेरी पृष्ठभूमि">MY BACKGROUND</span><h2 data-en="Education & Learning" data-hi="शिक्षा और सीखने का सफर">Education & Learning</h2><p data-en="My academic journey and technical training." data-hi="मेरी शैक्षणिक यात्रा और तकनीकी ट्रेनिंग।">My academic journey and technical training.</p></div>
+ <div class="timeline">
+  <div class="timeline-item reveal"><span class="dot"></span><div class="timeline-card"><h3>Bachelor of Arts (B.A.)</h3><p>Maharshi Dayanand Saraswati University (MDSU), Ajmer</p><span class="tag" data-en="Currently Pursuing" data-hi="वर्तमान में जारी">Currently Pursuing</span></div></div>
+  <div class="timeline-item reveal"><span class="dot"></span><div class="timeline-card"><h3>Senior Secondary — 12th</h3><p>RBSE · Agriculture Stream · 2023</p><span class="tag" data-en="Completed" data-hi="पूर्ण">Completed</span></div></div>
+  <div class="timeline-item reveal"><span class="dot"></span><div class="timeline-card"><h3>Secondary — 10th</h3><p>RBSE · 2021</p><span class="tag" data-en="Completed" data-hi="पूर्ण">Completed</span></div></div>
+  <div class="timeline-item reveal"><span class="dot"></span><div class="timeline-card"><h3>Data Analysis Training</h3><p>Mastercode Infotech, Hadapsar, Pune</p><span class="tag">Grade A</span></div></div>
+ </div>
+</div></section>
+<section id="skills"><div class="container">
+ <div class="section-head reveal"><span class="eyebrow" data-en="WHAT I WORK WITH" data-hi="मेरी तकनीकी क्षमताएं">WHAT I WORK WITH</span><h2 data-en="Technical Skills" data-hi="टेक्निकल स्किल्स">Technical Skills</h2><p data-en="Tools and technologies used in my learning and projects." data-hi="मेरी पढ़ाई और प्रोजेक्ट्स में उपयोग होने वाले टूल्स।">Tools and technologies used in my learning and projects.</p></div>
+ <div class="skills-layout">
+  <div class="skill-orbit reveal"><div class="orbit-center"><strong>DATA</strong><span>ANALYSIS</span></div><span class="orbit-dot">SQL</span><span class="orbit-dot">PY</span><span class="orbit-dot">BI</span><span class="orbit-dot">EX</span></div>
+  <div class="skill-grid">
+   <div class="skill-card reveal"><h3>Python</h3><p data-en="Programming and data processing." data-hi="प्रोग्रामिंग और डेटा प्रोसेसिंग।">Programming and data processing.</p></div>
+   <div class="skill-card reveal"><h3>SQL</h3><p data-en="Database queries and data management." data-hi="डेटाबेस क्वेरी और डेटा मैनेजमेंट।">Database queries and data management.</p></div>
+   <div class="skill-card reveal"><h3>Power BI</h3><p data-en="Interactive dashboards and visualization." data-hi="इंटरैक्टिव डैशबोर्ड और विज़ुअलाइजेशन।">Interactive dashboards and visualization.</p></div>
+   <div class="skill-card reveal"><h3>Advanced Excel</h3><p data-en="Data organization, formulas and analysis." data-hi="डेटा व्यवस्थित करना, फॉर्मूले और विश्लेषण।">Data organization, formulas and analysis.</p></div>
+   <div class="skill-card reveal"><h3>NumPy & Pandas</h3><p data-en="Data manipulation and numerical computing." data-hi="डेटा मैनीपुलेशन और न्यूमेरिकल कंप्यूटिंग।">Data manipulation and numerical computing.</p></div>
+   <div class="skill-card reveal"><h3>Matplotlib & Seaborn</h3><p data-en="Charts and data visualization." data-hi="चार्ट और डेटा विज़ुअलाइजेशन।">Charts and data visualization.</p></div>
+   <div class="skill-card reveal"><h3>HTML & CSS</h3><p data-en="Website and portfolio development." data-hi="वेबसाइट और पोर्टफोलियो डेवलपमेंट।">Website and portfolio development.</p></div>
+   <div class="skill-card reveal"><h3>Streamlit</h3><p data-en="Building interactive data applications." data-hi="इंटरैक्टिव डेटा एप्लिकेशन बनाना।">Building interactive data applications.</p></div>
+  </div>
+ </div>
+</div></section>
+<section class="certificates" id="certificates"><div class="container">
+ <div class="section-head reveal"><span class="eyebrow" data-en="ACHIEVEMENTS" data-hi="उपलब्धियां">ACHIEVEMENTS</span><h2 data-en="Certificates & Documents" data-hi="सर्टिफिकेट और दस्तावेज">Certificates & Documents</h2><p data-en="Professional learning, certificates and internship document." data-hi="प्रोफेशनल ट्रेनिंग, सर्टिफिकेट और इंटर्नशिप दस्तावेज।">Professional learning, certificates and internship document.</p></div>
+ <div class="certificate-grid">
+  <article class="certificate-card reveal"><div class="cert-icon">🏆</div><div><h3>Data Analytics</h3><p>Mastercode Infotech, Hadapsar, Pune</p><div class="doc-actions"><a href="Certificate%20Format.pdf" target="_blank" rel="noopener" data-en="View Certificate ↗" data-hi="सर्टिफिकेट देखें ↗">View Certificate ↗</a><a href="Certificate%20Format.pdf" download data-en="Download ↓" data-hi="डाउनलोड ↓">Download ↓</a></div></div></article>
+  <article class="certificate-card reveal"><div class="cert-icon">☁️</div><div><h3>Introduction to Generative AI Studio</h3><p>Google Cloud</p><div class="doc-actions"><a href="rajpal%20google%20cloud%20certifacte(3).pdf" target="_blank" rel="noopener" data-en="View Certificate ↗" data-hi="सर्टिफिकेट देखें ↗">View Certificate ↗</a><a href="rajpal%20google%20cloud%20certifacte(3).pdf" download data-en="Download ↓" data-hi="डाउनलोड ↓">Download ↓</a></div></div></article>
+  <article class="certificate-card reveal"><div class="cert-icon">📊</div><div><h3>Python for Data Analysis</h3><p>Google Cloud</p><div class="doc-actions"><a href="rajpal%20certificate.pdf" target="_blank" rel="noopener" data-en="View Certificate ↗" data-hi="सर्टिफिकेट देखें ↗">View Certificate ↗</a><a href="rajpal%20certificate.pdf" download data-en="Download ↓" data-hi="डाउनलोड ↓">Download ↓</a></div></div></article>
+  <article class="certificate-card reveal"><div class="cert-icon">💼</div><div><h3>Internship Offer Letter</h3><p>AvaniR Technologies Pvt. Ltd.</p><div class="doc-actions"><a href="Job_Offer_Letter(1).pdf" target="_blank" rel="noopener" data-en="View Offer Letter ↗" data-hi="ऑफर लेटर देखें ↗">View Offer Letter ↗</a><a href="Job_Offer_Letter(1).pdf" download data-en="Download ↓" data-hi="डाउनलोड ↓">Download ↓</a></div></div></article>
+ </div>
+</div></section>
+<section class="projects" id="projects"><div class="container">
+ <div class="section-head reveal"><span class="eyebrow" data-en="MY WORK" data-hi="मेरा काम">MY WORK</span><h2 data-en="Projects & Creations" data-hi="प्रोजेक्ट्स और क्रिएशन्स">Projects & Creations</h2><p data-en="Practical work and digital ideas I have been developing." data-hi="मेरे द्वारा विकसित किए गए प्रैक्टिकल काम और डिजिटल आइडिया।">Practical work and digital ideas I have been developing.</p></div>
+ <div class="project-grid">
+  <article class="project-card reveal"><div class="project-icon">📈</div><h3>Raj Data Analyzer</h3><p data-en="A Python and Streamlit application for exploring CSV/XLSX datasets, data cleaning and visualization." data-hi="CSV/XLSX डेटासेट, डेटा क्लीनिंग और विज़ुअलाइजेशन के लिए Python और Streamlit एप्लिकेशन।">A Python and Streamlit application for exploring CSV/XLSX datasets, data cleaning and visualization.</p><div class="project-links"><a href="https://raj-data-analyzer-acxo8aq844dxucc5rf9dm3.streamlit.app/" target="_blank" rel="noopener">Live Application ↗</a><a href="https://github.com/sar945945-debug/Raj-Data-Analyzer" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+  <article class="project-card reveal"><div class="project-icon">🌾</div><h3>Rajasthan Kisan Sevaye</h3><p data-en="A web project concept focused on useful digital services and information for farmers in Rajasthan." data-hi="राजस्थान के किसानों के लिए उपयोगी डिजिटल सेवाओं और जानकारी पर आधारित वेब प्रोजेक्ट।">A web project concept focused on useful digital services and information for farmers in Rajasthan.</p><div class="project-links"><a href="https://github.com/sar945945-debug/Rajasthan-Kisan-Sevaye" target="_blank" rel="noopener">GitHub Project ↗</a></div></article>
+  <article class="project-card reveal"><div class="project-icon">📊</div><h3>Power BI Business Dashboards</h3><p data-en="Interactive business dashboards with KPI cards, slicers, filters and data visualizations." data-hi="KPI कार्ड, स्लाइसर, फिल्टर और डेटा विज़ुअलाइजेशन वाले इंटरैक्टिव बिजनेस डैशबोर्ड।">Interactive business dashboards with KPI cards, slicers, filters and data visualizations.</p><div class="project-links"><span class="gold" style="font-size:12px;font-weight:800">Power BI · Excel · SQL</span></div></article>
+ </div>
+</div></section>
+<section class="experience" id="experience"><div class="container">
+ <div class="section-head reveal"><span class="eyebrow" data-en="PROFESSIONAL JOURNEY" data-hi="प्रोफेशनल सफर">PROFESSIONAL JOURNEY</span><h2 data-en="Internship Experience" data-hi="इंटर्नशिप अनुभव">Internship Experience</h2><p data-en="My current professional learning journey." data-hi="मेरी वर्तमान प्रोफेशनल लर्निंग यात्रा।">My current professional learning journey.</p></div>
+ <div class="experience-card reveal">
+  <div class="experience-top"><div><h3>Data Analyst Intern</h3><div class="company">AvaniR Technologies Pvt. Ltd.</div></div><span class="date">17 Aug 2026 – 16 Feb 2027</span></div>
+  <p data-en="Currently gaining practical exposure to professional workflows and data-related tasks while continuing to develop analytical and technical skills." data-hi="प्रोफेशनल वर्कफ्लो और डेटा से जुड़े कार्यों का व्यावहारिक अनुभव प्राप्त कर रहा हूं और अपनी विश्लेषणात्मक तथा तकनीकी क्षमताओं को विकसित कर रहा हूं।">Currently gaining practical exposure to professional workflows and data-related tasks while continuing to develop analytical and technical skills.</p>
+  <span class="tag" style="background:#454035;color:#e8c982" data-en="Currently Working" data-hi="वर्तमान में कार्यरत">Currently Working</span>
+ </div>
+</div></section>
+<section class="resume" id="resume"><div class="container">
+ <div class="resume-box reveal"><div><h3 data-en="Explore My Professional Resume" data-hi="मेरा प्रोफेशनल रिज्यूमे देखें">Explore My Professional Resume</h3><p data-en="Learn more about my education, technical skills, projects, training and experience." data-hi="मेरी शिक्षा, तकनीकी स्किल्स, प्रोजेक्ट्स, ट्रेनिंग और अनुभव के बारे में जानें।">Learn more about my education, technical skills, projects, training and experience.</p></div><div class="actions"><a class="btn" href="RAJPAL%20RESUME%20PRIMUME.pdf" target="_blank" rel="noopener" data-en="View Resume ↗" data-hi="रिज्यूमे देखें ↗">View Resume ↗</a><a class="btn outline" href="RAJPAL%20RESUME%20PRIMUME.pdf" download data-en="Download ↓" data-hi="डाउनलोड ↓">Download ↓</a></div></div>
+</div></section>
+<section id="contact"><div class="container">
+ <div class="section-head reveal"><span class="eyebrow" data-en="GET IN TOUCH" data-hi="संपर्क करें">GET IN TOUCH</span><h2 data-en="Let's Connect" data-hi="आइए जुड़ते हैं">Let's Connect</h2><p data-en="Have an opportunity, idea or project? Feel free to connect." data-hi="कोई अवसर, आइडिया या प्रोजेक्ट है? बेझिझक संपर्क करें।">Have an opportunity, idea or project? Feel free to connect.</p></div>
+ <div class="contact-grid">
+  <div class="contact-card reveal"><h3 data-en="Contact Information" data-hi="संपर्क जानकारी">Contact Information</h3>
+   <div class="contact-item"><span class="contact-icon">✉</span><div><small>EMAIL</small><a href="mailto:rajpal492518@gmail.com">rajpal492518@gmail.com</a></div></div>
+   <div class="contact-item"><span class="contact-icon">in</span><div><small>LINKEDIN</small><a href="https://www.linkedin.com/in/rajpal-dukiya-8a545a323" target="_blank" rel="noopener">Rajpal Dukiya ↗</a></div></div>
+   <div class="contact-item"><span class="contact-icon">⌘</span><div><small>GITHUB</small><a href="https://github.com/sar945945-debug" target="_blank" rel="noopener">sar945945-debug ↗</a></div></div>
+   <div class="contact-item"><span class="contact-icon">◎</span><div><small>INSTAGRAM</small><a href="https://www.instagram.com/rajpal_dukiya" target="_blank" rel="noopener">@rajpal_dukiya ↗</a></div></div>
+   <div class="contact-item"><span class="contact-icon">⌖</span><div><small data-en="LOCATION" data-hi="स्थान">LOCATION</small><strong>Mundwa, Nagaur, Rajasthan</strong></div></div>
+  </div>
+  <form class="contact-card reveal" id="contactForm"><h3 data-en="Send Me a Message" data-hi="मुझे संदेश भेजें">Send Me a Message</h3>
+   <div class="form-group"><label for="senderName" data-en="Your Name" data-hi="आपका नाम">Your Name</label><input id="senderName" type="text" required placeholder="Enter your name" data-placeholder-en="Enter your name" data-placeholder-hi="अपना नाम लिखें"></div>
+   <div class="form-group"><label for="senderEmail" data-en="Your Email" data-hi="आपका ईमेल">Your Email</label><input id="senderEmail" type="email" required placeholder="Enter your email" data-placeholder-en="Enter your email" data-placeholder-hi="अपना ईमेल लिखें"></div>
+   <div class="form-group"><label for="senderMessage" data-en="Your Message" data-hi="आपका संदेश">Your Message</label><textarea id="senderMessage" required placeholder="Write your message..." data-placeholder-en="Write your message..." data-placeholder-hi="अपना संदेश लिखें..."></textarea></div>
+   <button class="btn" style="width:100%" type="submit" data-en="Send Message →" data-hi="संदेश भेजें →">Send Message →</button>
+  </form>
+ </div>
+</div></section>
 </main>
-
-<footer>
-    <div class="container">
-        <p>© <span id="year"></span> Rajpal Dukiya. All Rights Reserved.</p>
-        <p>Build • Analyze • Create • Grow</p>
-    </div>
-</footer>
-
+<footer><div class="container"><div class="footer-logo">RAJ<span>PAL.</span></div><p>Data Analyst | Developer | Programmer</p><div class="footer-links"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div><p>© <span id="year"></span> Rajpal Dukiya. All Rights Reserved.</p></div></footer>
+<button id="topBtn" type="button" aria-label="Back to top">↑</button>
 <script>
-let currentLanguage = "en";
-
-function toggleLanguage() {
-    currentLanguage = currentLanguage === "en" ? "hi" : "en";
-
-    document.querySelectorAll("[data-en]").forEach(element => {
-        element.textContent = element.getAttribute("data-" + currentLanguage);
-    });
-
-    document.getElementById("langBtn").textContent =
-        currentLanguage === "en" ? "हिंदी" : "English";
-
-    document.documentElement.lang = currentLanguage;
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+$("#year").textContent=new Date().getFullYear();
+const menuBtn=$("#menuBtn"),navLinks=$("#navLinks");
+menuBtn.addEventListener("click",()=>{navLinks.classList.toggle("open");menuBtn.textContent=navLinks.classList.contains("open")?"✕":"☰";});
+$$(".nav-links a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");menuBtn.textContent="☰";}));
+const topBtn=$("#topBtn"),progress=$("#progress");
+window.addEventListener("scroll",()=>{
+ const max=document.documentElement.scrollHeight-window.innerHeight;
+ progress.style.width=(max>0?window.scrollY/max*100:0)+"%";
+ topBtn.classList.toggle("show",window.scrollY>450);
+},{passive:true});
+topBtn.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+if("IntersectionObserver" in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target);}
+ }),{threshold:.1});
+ $$(".reveal").forEach(el=>observer.observe(el));
+}else{$$(".reveal").forEach(el=>el.classList.add("show"));}
+const sections=$$("main section[id]"),navItems=$$(".nav-links a");
+window.addEventListener("scroll",()=>{
+ let current="home";
+ sections.forEach(section=>{if(window.scrollY>=section.offsetTop-140)current=section.id;});
+ navItems.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+current));
+},{passive:true});
+let currentLanguage=localStorage.getItem("portfolioLanguage")||"en";
+function changeLanguage(language){
+ currentLanguage=language;document.documentElement.lang=language;
+ $$("[data-en][data-hi]").forEach(el=>{el.textContent=el.getAttribute(language==="hi"?"data-hi":"data-en");});
+ $$("[data-placeholder-en]").forEach(el=>{el.placeholder=el.getAttribute(language==="hi"?"data-placeholder-hi":"data-placeholder-en");});
+ $("#langBtn").textContent=language==="hi"?"English":"हिंदी";
+ localStorage.setItem("portfolioLanguage",language);
 }
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        }
-    });
-}, { threshold: 0.12 });
-
-document.querySelectorAll(".reveal").forEach(element => {
-    observer.observe(element);
+$("#langBtn").addEventListener("click",()=>changeLanguage(currentLanguage==="en"?"hi":"en"));
+changeLanguage(currentLanguage);
+$("#contactForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ const name=$("#senderName").value.trim(),email=$("#senderEmail").value.trim(),message=$("#senderMessage").value.trim();
+ const subject=encodeURIComponent("Portfolio Contact - "+name);
+ const body=encodeURIComponent("Name: "+name+"\nEmail: "+email+"\n\nMessage:\n"+message);
+ window.location.href="mailto:rajpal492518@gmail.com?subject="+subject+"&body="+body;
 });
-
-document.getElementById("year").textContent = new Date().getFullYear();
 </script>
-
 </body>
 </html>
